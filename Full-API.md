@@ -1,13 +1,9 @@
 The `firebase-sync` module exports these components:
 
----
-
 **getFirebaseSyncReducer( initialState = {} )**
 
 Creates the reducer and accepts the reducer initial state as argument.
 If you are working with Immutable.js you should pass in a `Map()` as initial state.
-
----
 
 **getFirebaseSync( firebase, store )( defaultProps = {} )**
 
@@ -17,19 +13,13 @@ Finally we accept an optional `defaultProps` arg. If you are working with Immuta
 
 e.g. `getFirebaseSync(firebase, store)({ onPostProcessItem: fromJS })`
 
----
-
 **getFirebaseSyncSelector( firebaseSyncReducerName )**
 
 Creates the `firebaseSyncSelector` utility.
 
----
-
 **getFirebaseSyncMapState( firebaseSyncReducerName )**
 
 Creates the `firebaseSyncMapState` utility.
-
----
 
 **firebaseSyncActions**
 
