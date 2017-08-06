@@ -1,3 +1,7 @@
+The `firebase-sync` module exports this components:
+
+---
+
 **getFirebaseSyncReducer( initialState = {} )**
 
 Creates the reducer and accepts the reducer initial state as argument.
