@@ -1,4 +1,14 @@
-The `firebase-sync` module exports these components:
+# The setup modules
+
+```
+import {
+  getFirebaseSyncReducer,
+  getFirebaseSync,
+  getFirebaseSyncSelector,
+  getFirebaseSyncMapState,
+  firebaseSyncActions
+} from 'firebase-sync';
+```
 
 **getFirebaseSyncReducer( initialState = {} )**
 
