@@ -1,4 +1,4 @@
-The `firebase-sync` module exports this components:
+The `firebase-sync` module exports these components:
 
 ---
 
