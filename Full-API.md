@@ -22,7 +22,7 @@ Creates the `FirebaseSync` component. You must pass in a **previously configured
 
 Finally we accept an optional `defaultProps` arg. If you are working with Immutable.js you should use this to pass `fromJS` to the `onPostProcessItem` function to turn every fetched item into an immutable object before saving then on the redux store.
 
-e.g. `getFirebaseSync(firebase, store)({ onPostProcessItem: fromJS })`
+e.g. `getFirebaseSync(firebase, store)({ defaultProps: { onPostProcessItem: fromJS } })`
 
 **getFirebaseSyncConnect( firebaseSyncReducerName )**
 
